@@ -28,12 +28,12 @@ The goal is to understand how Netflix’s library has evolved and which factors 
 ## 🔑 Key Features
 | Feature | Description |
 |----------|-------------|
-| 🎯 **KPI Cards** | Total Titles, Total Movies, Total Shows, Average IMDb Score |
-| 📈 **Top Rated Titles** | Bar chart showing highest-rated movies and shows |
-| 🗺️ **Titles by Country** | Map visual of Netflix’s global reach |
-| 📅 **Titles Over Time** | Line chart of content growth by release year |
-| 🍿 **Genre Insights** | Column chart comparing IMDb scores across genres |
-| 🎚️ **Interactive Filters** | Type (Movie/Show), Year, Country |
+| 🎯 **KPI Cards** | Total Titles, Total Movies, Total Shows, Average IMDb Score, Total IMDB Votes|
+| 📈 **Top Genres** | Bar chart showing highest-rated movies and shows genres |
+| 🗺️ **Country Contribution** | Map visual of Netflix’s global reach |
+| 📅 **Titles Trends Over Time** | Line chart of content growth by release year |
+| 🍿 **Avg IMDB Score by Title** | Column chart comparing Avg IMDb scores and Titles across genres |
+| 🎚️ **Interactive Filters** |Genres, IMDB Score, Release Year,Production Country |
 
 ---
 
@@ -75,4 +75,4 @@ Data Analytics Enthusiast | Power BI Developer
 
 ---
 
-> 💡 *Flixlytics turns Netflix data into visual stories — because every dataset deserves a spotlight.*  
+> 💡 *The Dashboard turns Netflix data into visual stories — because every dataset deserves a spotlight.*  
