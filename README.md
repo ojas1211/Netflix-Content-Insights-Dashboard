@@ -33,7 +33,9 @@ The goal is to understand how Netflix’s library has evolved and which factors 
 | 🗺️ **Country Contribution** | Map visual of Netflix’s global reach |
 | 📅 **Titles Trends Over Time** | Line chart of content growth by release year |
 | 🍿 **Avg IMDB Score by Title** | Column chart comparing Avg IMDb scores and Titles across genres |
-| 🎚️ **Interactive Filters** |Genres, IMDB Score, Release Year,Production Country |
+|📐**Distribution By Type**| Pie chart showing distribution of movies and shows**|
+|**IMDB Score Vs Votes**| Scatter Chart showing Popularity insight |
+| 🎚️ **Interactive Slicers** |Genres, IMDB Score, Release Year,Production Country |
 
 ---
 
