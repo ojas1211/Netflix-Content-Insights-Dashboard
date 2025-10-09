@@ -71,7 +71,7 @@ The goal is to understand how Netflix’s library has evolved and which factors 
 ## 📢 Author
 Ojaswi Kumar Sharma  
 Data Analytics Enthusiast | Power BI Developer  
-📧 *[optional contact or LinkedIn link]*  
+ 
 
 ---
 
